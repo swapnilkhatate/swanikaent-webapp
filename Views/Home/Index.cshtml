@@ -1,0 +1,96 @@
+@{
+    ViewData["Title"] = "Swanika Enterprise — Rangoli Colors";
+}
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>@ViewData["Title"]</title>
+    <meta name="description" content="Swanika Enterprise — Handcrafted rangoli colors and supplies" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <div class="brand">
+        <div class="logo">SE</div>
+        <div>
+            <div style="font-weight:800">Swanika Enterprise</div>
+            <div style="font-size:12px;color:var(--muted)">Handmade rangoli colors & supplies</div>
+        </div>
+    </div>
+    <nav class="nav-hide">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+<div class="card">
+    <h1>Bring color to every festival — natural rangoli pigments</h1>
+    <p class="lead">Bright, long-lasting powdered colors made from natural ingredients. Safe for children and eco-friendly packaging.</p>
+    <a class="cta" href="#products">Shop Bestsellers</a>
+
+    <div id="products" class="products">
+        <div class="product card">
+            <div class="swatch" style="background:#ff6b6b"></div>
+            <div class="name">Vibrant Red</div>
+            <div class="price">₹120 / 200g</div>
+        </div>
+        <div class="product card">
+            <div class="swatch" style="background:#ffd166"></div>
+            <div class="name">Saffron Yellow</div>
+            <div class="price">₹110 / 200g</div>
+        </div>
+        <div class="product card">
+            <div class="swatch" style="background:#2dd4bf"></div>
+            <div class="name">Leafy Green</div>
+            <div class="price">₹130 / 200g</div>
+        </div>
+    </div>
+</div>
+
+<aside class="sidebar">
+    <div class="promo card">
+        <div class="badge">Popular</div>
+        <h3>Festival Combo Pack</h3>
+        <p class="lead">6 colors | 1kg total — perfect for festivals</p>
+        <strong>₹599</strong>
+
+        <form id="contactForm">
+            <input id="name" placeholder="Your name" />
+            <input id="phone" placeholder="+91 9xxxxxxxxx" />
+            <button class="primary">Request Quote</button>
+        </form>
+        <div id="msg"></div>
+    </div>
+</aside>
+</section>
+
+<section id="about" class="card">
+    <h2>About Swanika</h2>
+    <p class="lead">Family-run maker of natural rangoli pigments using eco-friendly methods.</p>
+</section>
+
+<footer>
+    © Swanika Enterprise — Made with care.
+</footer>
+
+</div>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    document.getElementById('msg').innerText = "Thanks! We'll contact you shortly.";
+});
+</script>
+
+</body>
+</html>

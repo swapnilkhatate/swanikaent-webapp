@@ -1,0 +1,9 @@
+@model IEnumerable<SwanikaRangoliWebApp.Models.RangoliProduct>
+
+<h2>Our Rangoli Products</h2>
+<ul>
+@foreach (var item in Model)
+{
+    <li>@item.Name - ₹@item.Price</li>
+}
+</ul>
